@@ -102,31 +102,31 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
           <div className="space-y-6">
             <div className="flex items-center gap-3 group">
               <div className="w-11 h-11 bg-secondary flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
-                <span className="text-secondary-foreground font-bold text-xl">E</span>
+                <span className="text-secondary-foreground font-bold text-xl">V</span>
               </div>
               <div>
-                <span className="font-serif text-xl font-bold block leading-none">Empresa Pro</span>
+                <span className="font-serif text-xl font-bold block leading-none">Vértice</span>
                 <span className="text-[10px] text-background/50 uppercase tracking-wider">Consultoria</span>
               </div>
             </div>
             <p className="text-background/70 text-sm leading-relaxed">
-              Transformando empresas há mais de 15 anos com estratégias 
-              inovadoras e resultados mensuráveis.
+              Consultoria empresarial focada em resultados práticos 
+              para pequenas e médias empresas.
             </p>
             
             {/* Contato rápido */}
             <div className="space-y-3 pt-2">
-              <a href="tel:+551134567890" className="flex items-center gap-3 text-background/70 hover:text-background text-sm transition-colors duration-300">
+              <a href="tel:+551132515800" className="flex items-center gap-3 text-background/70 hover:text-background text-sm transition-colors duration-300">
                 <Phone className="w-4 h-4" />
-                (11) 3456-7890
+                (11) 3251-5800
               </a>
-              <a href="mailto:contato@empresapro.com.br" className="flex items-center gap-3 text-background/70 hover:text-background text-sm transition-colors duration-300">
+              <a href="mailto:contato@verticeconsultoria.com.br" className="flex items-center gap-3 text-background/70 hover:text-background text-sm transition-colors duration-300">
                 <Mail className="w-4 h-4" />
-                contato@empresapro.com.br
+                contato@verticeconsultoria.com.br
               </a>
               <div className="flex items-start gap-3 text-background/70 text-sm">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>Av. Paulista, 1000 - 15º andar<br />São Paulo - SP</span>
+                <span>R. Augusta, 2840 - Cj. 41<br />Cerqueira César - São Paulo/SP</span>
               </div>
             </div>
           </div>
@@ -219,7 +219,7 @@ const Footer = forwardRef<HTMLElement>((_, ref) => {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-background/50 text-sm text-center md:text-left">
-              © {currentYear} Empresa Pro Consultoria. Todos os direitos reservados.
+              © {currentYear} Vértice Consultoria Empresarial Ltda. CNPJ: 18.456.789/0001-02
             </p>
             <div className="flex items-center gap-6 text-sm text-background/50">
               <a href="#" className="hover:text-background transition-colors duration-300">

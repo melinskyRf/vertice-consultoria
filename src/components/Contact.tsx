@@ -22,23 +22,23 @@ const Contact = forwardRef<HTMLElement>((_, ref) => {
   const contactInfo = [
     {
       icon: MapPin,
-      title: "Localização",
-      content: "Av. Paulista, 1000 - 15º andar\nBela Vista, São Paulo - SP",
+      title: "Endereço",
+      content: "R. Augusta, 2840 - Cj. 41\nCerqueira César - São Paulo/SP",
     },
     {
       icon: Phone,
       title: "Telefone",
-      content: "(11) 3456-7890\n(11) 98765-4321",
+      content: "(11) 3251-5800\n(11) 97845-2100",
     },
     {
       icon: Mail,
       title: "E-mail",
-      content: "contato@empresapro.com.br\ncomercial@empresapro.com.br",
+      content: "contato@verticeconsultoria.com.br\natendimento@verticeconsultoria.com.br",
     },
     {
       icon: Clock,
-      title: "Horário de Atendimento",
-      content: "Segunda a Sexta\n08h às 18h",
+      title: "Atendimento",
+      content: "Segunda a Sexta\n9h às 18h",
     },
   ];
 
