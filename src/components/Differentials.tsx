@@ -9,35 +9,35 @@ const Differentials = forwardRef<HTMLElement>((_, ref) => {
   const differentials = [
     {
       icon: Award,
-      title: "Expertise Comprovada",
+      title: "Conhecimento de Mercado",
       description:
-        "Mais de 500 projetos entregues com sucesso em diversos segmentos do mercado.",
+        "Atuamos em setores como varejo, indústria, serviços e tecnologia.",
     },
     {
       icon: Clock,
-      title: "Agilidade & Precisão",
+      title: "Prazos Respeitados",
       description:
-        "Metodologias ágeis que garantem entregas rápidas sem comprometer a qualidade.",
+        "Cronogramas realistas e entregas dentro do combinado.",
     },
     {
       icon: Handshake,
-      title: "Parceria Estratégica",
+      title: "Atendimento Próximo",
       description:
-        "Atuamos como extensão da sua equipe, comprometidos com seus objetivos.",
+        "Você fala direto com quem executa o projeto, sem intermediários.",
     },
     {
       icon: Zap,
-      title: "Inovação Constante",
+      title: "Foco em Resultado",
       description:
-        "Ferramentas e metodologias atualizadas para soluções de vanguarda.",
+        "Medimos nosso trabalho pelo impacto real no seu negócio.",
     },
   ];
 
   const stats = [
-    { value: 500, suffix: "+", label: "Projetos Realizados" },
-    { value: 98, suffix: "%", label: "Clientes Satisfeitos" },
-    { value: 15, suffix: "+", label: "Anos no Mercado" },
-    { value: 2, suffix: "Bi+", prefix: "R$", label: "Em Resultados" },
+    { value: 180, suffix: "+", label: "Empresas Atendidas" },
+    { value: 96, suffix: "%", label: "Clientes Satisfeitos" },
+    { value: 12, suffix: "+", label: "Anos no Mercado" },
+    { value: 340, suffix: "M+", prefix: "R$", label: "Economia Gerada" },
   ];
 
   const benefits = [

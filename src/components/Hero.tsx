@@ -73,7 +73,7 @@ const Hero = forwardRef<HTMLElement>((_, ref) => {
             }`}
           >
             <span className="w-2 h-2 bg-accent rounded-full animate-pulse" />
-            Consultoria Empresarial de Alto Impacto
+            Consultoria Estratégica e Gestão Empresarial
           </div>
           
           {/* Título principal */}
@@ -82,10 +82,10 @@ const Hero = forwardRef<HTMLElement>((_, ref) => {
               isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
             }`}
           >
-            Acelere o crescimento{" "}
+            Seu negócio pode{" "}
             <br className="hidden md:block" />
             <span className="relative inline-block">
-              <span className="text-accent">do seu negócio</span>
+              <span className="text-accent">ir mais longe</span>
               <span className={`absolute -bottom-2 left-0 h-1 bg-accent/60 transition-all duration-1000 delay-700 ${
                 isLoaded ? "w-full" : "w-0"
               }`} />
@@ -98,8 +98,8 @@ const Hero = forwardRef<HTMLElement>((_, ref) => {
               isLoaded ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
             }`}
           >
-            Há mais de 15 anos transformamos empresas com estratégias personalizadas, 
-            gestão eficiente e resultados mensuráveis. Sua próxima conquista começa aqui.
+            Ajudamos empresas a organizar processos, reduzir custos e tomar decisões 
+            mais assertivas. Fale com quem entende do seu mercado.
           </p>
           
           {/* CTAs */}
@@ -114,7 +114,7 @@ const Hero = forwardRef<HTMLElement>((_, ref) => {
               onClick={scrollToContact}
               className="group text-base px-8 py-6"
             >
-              Agende uma Consultoria Gratuita
+              Solicitar Diagnóstico Gratuito
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1.5 transition-transform duration-300" />
             </Button>
             <Button
@@ -135,9 +135,9 @@ const Hero = forwardRef<HTMLElement>((_, ref) => {
             }`}
           >
             {[
-              { value: "500+", label: "Projetos Entregues" },
-              { value: "98%", label: "Taxa de Satisfação" },
-              { value: "R$2Bi+", label: "Em Resultados Gerados" },
+              { value: "12+", label: "Anos de Mercado" },
+              { value: "180+", label: "Empresas Atendidas" },
+              { value: "96%", label: "Clientes Satisfeitos" },
             ].map((stat, index) => (
               <div key={index} className="text-center sm:text-left group">
                 <div className="text-2xl md:text-4xl font-bold text-accent group-hover:scale-105 transition-transform duration-300">{stat.value}</div>

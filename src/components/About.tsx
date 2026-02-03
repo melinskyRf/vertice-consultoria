@@ -25,9 +25,9 @@ const About = forwardRef<HTMLElement>((_, ref) => {
   ];
 
   const highlights = [
-    { number: "15+", text: "Anos de mercado" },
-    { number: "200+", text: "Clientes atendidos" },
-    { number: "50+", text: "Especialistas" },
+    { number: "12+", text: "Anos de mercado" },
+    { number: "180+", text: "Empresas atendidas" },
+    { number: "25", text: "Profissionais" },
   ];
 
   return (
@@ -51,20 +51,20 @@ const About = forwardRef<HTMLElement>((_, ref) => {
             
             <div className="space-y-5 text-muted-foreground leading-relaxed">
               <p className="text-lg">
-                Desde 2009, a <strong className="text-foreground">Empresa Pro</strong> atua 
-                no mercado de consultoria empresarial com um único propósito: 
-                <span className="text-secondary font-medium"> transformar potencial em resultados concretos</span>.
+                A <strong className="text-foreground">Vértice Consultoria</strong> nasceu 
+                em 2012 com um objetivo claro: 
+                <span className="text-secondary font-medium"> ajudar empresários a tomar melhores decisões</span>.
               </p>
               <p>
-                Nossa equipe multidisciplinar combina expertise técnica com visão 
-                estratégica, oferecendo soluções que vão além do convencional. 
-                Entendemos que cada empresa é única, por isso desenvolvemos 
-                abordagens personalizadas que se adaptam à sua realidade.
+                Trabalhamos lado a lado com nossos clientes para identificar 
+                oportunidades de melhoria, organizar processos e implementar 
+                mudanças que realmente fazem diferença no dia a dia. Nada de 
+                relatórios engavetados — entregamos soluções práticas.
               </p>
               <p>
-                Ao longo desses anos, construímos relacionamentos duradouros 
-                baseados em confiança, transparência e, principalmente, 
-                resultados. Seu sucesso é a nossa maior conquista.
+                Nosso time reúne profissionais com experiência em diferentes 
+                setores, o que nos permite entender os desafios específicos 
+                de cada negócio e propor caminhos viáveis.
               </p>
             </div>
 

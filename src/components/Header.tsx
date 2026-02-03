@@ -86,13 +86,13 @@ const Header = forwardRef<HTMLElement>((_, ref) => {
               }`}>
                 <span className={`font-bold text-xl transition-colors duration-300 ${
                   isScrolled ? "text-primary-foreground" : "text-card"
-                }`}>E</span>
+                }`}>V</span>
               </div>
               <div className="flex flex-col">
                 <span className={`font-serif text-xl font-bold leading-none transition-colors duration-300 ${
                   isScrolled ? "text-foreground" : "text-card"
                 }`}>
-                  Empresa Pro
+                  Vértice
                 </span>
                 <span className={`text-[10px] uppercase tracking-wider transition-colors duration-300 ${
                   isScrolled ? "text-muted-foreground" : "text-card/60"
@@ -131,13 +131,13 @@ const Header = forwardRef<HTMLElement>((_, ref) => {
             {/* CTA Desktop */}
             <div className="hidden lg:flex items-center gap-4">
               <a 
-                href="tel:+551134567890" 
+                href="tel:+551132515800" 
                 className={`flex items-center gap-2 text-sm font-medium transition-colors duration-300 ${
                   isScrolled ? "text-muted-foreground hover:text-foreground" : "text-card/70 hover:text-card"
                 }`}
               >
                 <Phone className="w-4 h-4" />
-                (11) 3456-7890
+                (11) 3251-5800
               </a>
               <Button
                 variant={isScrolled ? "default" : "secondary"}
@@ -221,11 +221,11 @@ const Header = forwardRef<HTMLElement>((_, ref) => {
               }}
             >
               <a 
-                href="tel:+551134567890" 
+                href="tel:+551132515800" 
                 className="flex items-center gap-3 text-muted-foreground hover:text-foreground transition-colors"
               >
                 <Phone className="w-5 h-5" />
-                (11) 3456-7890
+                (11) 3251-5800
               </a>
               <Button
                 variant="default"

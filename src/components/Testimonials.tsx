@@ -10,38 +10,38 @@ const Testimonials = forwardRef<HTMLElement>((_, ref) => {
   const testimonials = [
     {
       quote:
-        "A Empresa Pro foi fundamental na reestruturação da nossa operação. Em apenas 8 meses, aumentamos a produtividade em 47% e reduzimos custos operacionais em R$ 2,3 milhões. O retorno sobre o investimento superou todas as expectativas.",
-      author: "Carlos Eduardo Mendes",
-      role: "CEO",
-      company: "TechSolutions Brasil",
+        "Contratamos a Vértice para reorganizar nosso financeiro. Em seis meses, conseguimos enxergar onde estávamos perdendo dinheiro e corrigir. Valeu cada centavo.",
+      author: "Marcelo Figueiredo",
+      role: "Diretor",
+      company: "Figueiredo Autopeças",
+      initials: "MF",
+      rating: 5,
+    },
+    {
+      quote:
+        "O pessoal entende de verdade. Não ficaram só fazendo reunião, botaram a mão na massa junto com a gente. A diferença apareceu rápido nos números.",
+      author: "Patrícia Almeida",
+      role: "Sócia",
+      company: "PA Contabilidade",
+      initials: "PA",
+      rating: 5,
+    },
+    {
+      quote:
+        "Estávamos travados há anos sem conseguir crescer. A Vértice nos ajudou a enxergar o que estava errado e montar um plano que realmente funcionou.",
+      author: "João Batista Neto",
+      role: "Proprietário",
+      company: "JB Distribuidora",
+      initials: "JB",
+      rating: 5,
+    },
+    {
+      quote:
+        "Indicaram processos simples que facilitaram muito nosso dia a dia. A equipe é acessível e responde rápido quando preciso.",
+      author: "Carla Mendonça",
+      role: "Gerente Geral",
+      company: "Rede Farma Bem",
       initials: "CM",
-      rating: 5,
-    },
-    {
-      quote:
-        "O nível de profissionalismo e dedicação é excepcional. A equipe mergulhou na nossa realidade, entendeu nossos desafios e entregou soluções que realmente funcionam. Hoje somos uma empresa muito mais competitiva.",
-      author: "Ana Paula Rodrigues",
-      role: "Diretora Financeira",
-      company: "Grupo Horizonte",
-      initials: "AR",
-      rating: 5,
-    },
-    {
-      quote:
-        "Já trabalhamos com diversas consultorias, mas a Empresa Pro se destaca pela abordagem genuinamente personalizada. Eles não aplicam fórmulas prontas - desenvolvem estratégias específicas para cada situação.",
-      author: "Roberto Silva",
-      role: "Sócio-fundador",
-      company: "Inovare Indústria",
-      initials: "RS",
-      rating: 5,
-    },
-    {
-      quote:
-        "A consultoria transformou nossa gestão de pessoas. Conseguimos reduzir o turnover em 60% e aumentar significativamente o engajamento da equipe. Os resultados são visíveis no clima organizacional.",
-      author: "Marina Santos",
-      role: "Diretora de RH",
-      company: "Logística Express",
-      initials: "MS",
       rating: 5,
     },
   ];
